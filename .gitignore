@@ -1,1 +1,9 @@
 .env
+node_modules/
+.DS_Store
+*.log
+
+# local copies / scratch
+data/planet_cleaned copy.csv
+exo-ranker copy.html
+youth science expo.JPG
